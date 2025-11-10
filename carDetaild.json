@@ -203,7 +203,7 @@
     },
     {
       "id": 19,
-      "image": "https://i.ibb.co.com/hBX2k8F/car-battery.jpg",
+      "image": "../assets/car/battery.jpg",
       "name": "Amaron Car Battery",
       "description": "Long-lasting and reliable car battery compatible with most models.",
       "category": "Accessories",
@@ -214,7 +214,7 @@
     },
     {
       "id": 20,
-      "image": "https://i.ibb.co.com/TYbTXMp/car-cover.jpg",
+      "image": "../assets/car/carcover.jpg",
       "name": "Waterproof Car Cover",
       "description": "Protective car cover designed to resist dust, rain, and sunlight.",
       "category": "Accessories",
